@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name — Developer</title>
+<meta name="description" content="Developer building e-commerce and school-tech products.">
+<style>
+  :root{
+    --bg:#faf8f5; --fg:#1c1b19; --muted:#6b675f; --card:#ffffff; --line:#e7e2d9; --accent:#e8590c;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#141311; --fg:#f2efe9; --muted:#a29d92; --card:#1d1b18; --line:#2c2925; --accent:#ff8a3d; }
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:inherit}
+  .wrap{max-width:860px;margin:0 auto;padding:0 20px}
+  header{padding:20px 0;border-bottom:1px solid var(--line)}
+  nav{display:flex;justify-content:space-between;align-items:center}
+  nav .logo{font-weight:700;text-decoration:none}
+  nav ul{display:flex;gap:20px;list-style:none}
+  nav ul a{text-decoration:none;color:var(--muted);font-size:15px}
+  nav ul a:hover{color:var(--accent)}
+  .hero{padding:72px 0 48px}
+  .hero p.tag{color:var(--accent);font-weight:600;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+  .hero h1{font-size:clamp(34px,7vw,56px);line-height:1.1;margin:12px 0 18px;letter-spacing:-.02em}
+  .hero p.lead{color:var(--muted);max-width:560px;font-size:18px}
+  .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+  .btn{display:inline-block;padding:11px 20px;border-radius:10px;text-decoration:none;font-weight:600;font-size:15px;border:1px solid var(--line)}
+  .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+  .btn:hover{transform:translateY(-1px)}
+  section{padding:44px 0}
+  h2{font-size:24px;margin-bottom:22px;letter-spacing:-.01em}
+  .grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:12px}
+  .card h3{font-size:19px}
+  .card p{color:var(--muted);font-size:15px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px}
+  .tags span{font-size:12px;padding:3px 10px;border-radius:99px;border:1px solid var(--line);color:var(--muted)}
+  .card a.link{margin-top:auto;color:var(--accent);font-weight:600;text-decoration:none}
+  .card a.link:hover{text-decoration:underline}
+  .skills{display:flex;flex-wrap:wrap;gap:10px}
+  .skills span{padding:8px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:14px}
+  footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:14px}
+  footer .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="logo" href="#">Your Name</a>
+      <ul>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <p class="tag">Developer</p>
+    <h1>I build products that people actually use.</h1>
+    <p class="lead">From online stores to school payment tools, I design and ship web apps end to end.</p>
+    <div class="btns">
+      <a class="btn primary" href="#work">See my work</a>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+  </div>
+
+  <section id="work">
+    <h2>Selected work</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Mellowite</h3>
+        <p>An online boutique with a live storefront, product catalogue and checkout, built and marketed end to end.</p>
+        <div class="tags"><span>E-commerce</span><span>Shopify</span><span>Marketing</span></div>
+        <a class="link" href="https://Mellowite.shop" target="_blank" rel="noopener">Visit the store →</a>
+      </article>
+
+      <article class="card">
+        <h3>Project (tix)</h3>
+        <p>A school meal platform that replaces paper meal tickets with prepaid plans, student wallets, vendor payouts and parent funds.</p>
+        <div class="tags"><span>Web app</span><span>Payments</span><span>EdTech</span></div>
+        <a class="link" href="https://project-vercel-ready-nine.vercel.app/app" target="_blank" rel="noopener">Open the app →</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <p style="color:var(--muted);max-width:620px;margin-bottom:22px">
+      I'm a developer based in Nigeria. I like solving real, everyday problems, like slow school lunch queues or stores that need to sell online. Replace this paragraph with a short story about you.
+    </p>
+    <div class="skills">
+      <span>React</span><span>TypeScript</span><span>Node.js</span><span>Shopify</span><span>Vercel</span><span>UI/UX</span>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p style="color:var(--muted);margin-bottom:18px">Have a project in mind? Let's talk.</p>
+    <div class="btns">
+      <a class="btn primary" href="mailto:you@example.com">you@example.com</a>
+      <a class="btn" href="https://github.com/yourname" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap row">
+    <span>© <script>document.write(new Date().getFullYear())</script> Your Name</span>
+    <span>Built and hosted on Vercel</span>
+  </div>
+</footer>
+</body>
+</html>
